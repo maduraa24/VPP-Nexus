@@ -20,74 +20,6 @@ A comprehensive energy management dashboard for virtual power plants, featuring 
 - **Routing**: React Router DOM
 - **Date Handling**: date-fns
 
-## 📦 Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone <your-repo-url>
-   cd VPP
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Start development server**
-   ```bash
-   npm run dev
-   ```
-
-4. **Build for production**
-   ```bash
-   npm run build
-   ```
-
-## 🌐 Deployment on Render
-
-### Automatic Deployment
-
-1. **Connect your GitHub repository to Render**
-   - Go to [render.com](https://render.com)
-   - Sign up/login with your GitHub account
-   - Click "New +" and select "Static Site"
-
-2. **Configure the deployment**
-   - **Name**: `vpp-nexus` (or your preferred name)
-   - **Repository**: Select your GitHub repository
-   - **Branch**: `main` (or your default branch)
-   - **Root Directory**: Leave empty (root of the project)
-   - **Build Command**: `npm install && npm run build`
-   - **Publish Directory**: `dist`
-
-3. **Environment Variables** (Optional)
-   - `NODE_ENV`: `production`
-
-4. **Deploy**
-   - Click "Create Static Site"
-   - Render will automatically build and deploy your application
-
-### Manual Deployment
-
-If you prefer to deploy manually or need custom configuration:
-
-1. **Build the project locally**
-   ```bash
-   npm run build
-   ```
-
-2. **Upload the `dist` folder contents to your hosting provider**
-
-## 🔧 Configuration
-
-### Environment Variables
-
-Create a `.env` file in the root directory:
-
-```env
-VITE_APP_TITLE=VPP Nexus
-VITE_APP_VERSION=1.0.0
-```
 
 ### Customization
 
@@ -158,31 +90,6 @@ Charts and graphs are powered by Recharts:
 - **Image Optimization**: Optimized assets and icons
 - **Bundle Analysis**: Built-in bundle size monitoring
 
-## 🐛 Troubleshooting
-
-### Common Issues
-
-1. **Build Errors**
-   - Ensure Node.js version is 16+ 
-   - Clear `node_modules` and reinstall: `rm -rf node_modules && npm install`
-
-2. **Styling Issues**
-   - Check Tailwind CSS configuration
-   - Verify PostCSS setup
-
-3. **Deployment Issues**
-   - Check build command in Render configuration
-   - Verify publish directory is set to `dist`
-
-### Development Tips
-
-- Use `npm run preview` to test production build locally
-- Check browser console for any runtime errors
-- Use React Developer Tools for component debugging
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🤝 Contributing
 
@@ -192,13 +99,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 4. Push to branch: `git push origin feature/new-feature`
 5. Submit a Pull Request
 
-## 📞 Support
-
-For support and questions:
-- Create an issue in the GitHub repository
-- Check the documentation in the `/docs` folder
-- Review the component examples in `/src/components`
-
----
 
 **VPP Nexus** - Empowering sustainable energy management through intelligent technology.
